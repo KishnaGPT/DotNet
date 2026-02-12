@@ -1,0 +1,6 @@
+@WebAPIModelBind_HostAddress = http://localhost:5042
+
+GET {{WebAPIModelBind_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
